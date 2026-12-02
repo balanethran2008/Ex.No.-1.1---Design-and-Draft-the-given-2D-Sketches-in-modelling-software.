@@ -17,31 +17,35 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 2.	Select the plane for sketching. 
 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+<img width="260" height="455" alt="Screenshot 2026-10-07 195833" src="https://github.com/user-attachments/assets/21718376-c1b4-4e89-b8af-f45e80eb35b0" />
+
 
 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+<img width="190" height="278" alt="Screenshot 2026-10-07 200257" src="https://github.com/user-attachments/assets/55d8facf-c299-4208-9b0c-adde8864c1c3" />
+
 
 5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+<img width="301" height="495" alt="Screenshot 2026-11-11 202914" src="https://github.com/user-attachments/assets/38e9c178-f75b-4a3e-8c61-41ebf1115e33" />
 
 6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
+<img width="256" height="155" alt="Screenshot 2026-11-11 202956" src="https://github.com/user-attachments/assets/95040978-d4a2-421d-ba59-1ffa5b080a76" />
 
 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
 
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
+<img width="335" height="332" alt="Screenshot 2026-11-11 203114" src="https://github.com/user-attachments/assets/c73dc4c4-c8aa-41b2-a982-f56632d59dff" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+
+
 
 
 ## SKETCHS
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
+<img width="983" height="696" alt="Screenshot 2026-10-06 082158" src="https://github.com/user-attachments/assets/263ecca7-1bce-46c2-a2d9-a06f702fcc1d" />
 
 
 ## RESULT
